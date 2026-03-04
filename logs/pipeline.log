@@ -1,0 +1,29 @@
+2026-03-03 23:56:39,208 - INFO - ==================================================
+2026-03-03 23:56:39,209 - INFO - Starting Bronze ingestion
+2026-03-03 23:56:39,209 - INFO - ==================================================
+2026-03-03 23:56:39,210 - INFO - Reading from: data/cms_medicare_raw.csv
+2026-03-03 23:57:37,060 - INFO - Total rows loaded: 9,660,647
+2026-03-04 00:00:09,783 - INFO - ==================================================
+2026-03-04 00:00:09,783 - INFO - Starting Bronze ingestion
+2026-03-04 00:00:09,783 - INFO - ==================================================
+2026-03-04 00:00:09,783 - INFO - Reading from: data/cms_medicare_raw.csv
+2026-03-04 00:01:03,957 - INFO - Total rows loaded: 9,660,647
+2026-03-04 00:02:45,948 - INFO - ==================================================
+2026-03-04 00:02:45,949 - INFO - Starting Bronze ingestion
+2026-03-04 00:02:45,949 - INFO - ==================================================
+2026-03-04 00:02:45,949 - INFO - Reading from: data/cms_medicare_raw.csv
+2026-03-04 00:03:34,251 - INFO - Total rows loaded: 9,660,647
+2026-03-04 00:06:14,826 - INFO - ==================================================
+2026-03-04 00:06:14,826 - INFO - Starting Bronze ingestion
+2026-03-04 00:06:14,826 - INFO - ==================================================
+2026-03-04 00:06:14,827 - INFO - Reading from: data/cms_medicare_raw.csv
+2026-03-04 00:07:20,137 - INFO - Total rows loaded: 9,660,647
+2026-03-04 00:10:29,449 - INFO - Bronze file saved: bronze/cms_medicare_bronze.csv
+2026-03-04 00:10:29,464 - INFO - Bronze ingestion complete!
+2026-03-04 00:15:28,755 - INFO - ==================================================
+2026-03-04 00:15:28,755 - INFO - Starting Bronze ingestion
+2026-03-04 00:15:28,755 - INFO - ==================================================
+2026-03-04 00:15:28,756 - INFO - Reading from: data/cms_medicare_raw.csv
+2026-03-04 00:16:34,993 - INFO - Total rows loaded: 9,660,647
+2026-03-04 00:19:52,078 - INFO - Bronze file saved: bronze/cms_medicare_bronze.csv
+2026-03-04 00:19:52,084 - INFO - Bronze ingestion complete!

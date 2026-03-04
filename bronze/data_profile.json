@@ -1,0 +1,237 @@
+{
+    "ingestion_timestamp": "2026-03-04T00:16:35.001797",
+    "total_rows": 9660647,
+    "total_columns": 28,
+    "null_counts": {
+        "Rndrng_NPI": 0,
+        "Rndrng_Prvdr_Last_Org_Name": 0,
+        "Rndrng_Prvdr_First_Name": 537099,
+        "Rndrng_Prvdr_MI": 3389108,
+        "Rndrng_Prvdr_Crdntls": 1080460,
+        "Rndrng_Prvdr_Ent_Cd": 0,
+        "Rndrng_Prvdr_St1": 0,
+        "Rndrng_Prvdr_St2": 7353519,
+        "Rndrng_Prvdr_City": 0,
+        "Rndrng_Prvdr_State_Abrvtn": 0,
+        "Rndrng_Prvdr_State_FIPS": 5,
+        "Rndrng_Prvdr_Zip5": 1,
+        "Rndrng_Prvdr_RUCA": 7600,
+        "Rndrng_Prvdr_RUCA_Desc": 7600,
+        "Rndrng_Prvdr_Cntry": 0,
+        "Rndrng_Prvdr_Type": 0,
+        "Rndrng_Prvdr_Mdcr_Prtcptg_Ind": 0,
+        "HCPCS_Cd": 0,
+        "HCPCS_Desc": 0,
+        "HCPCS_Drug_Ind": 0,
+        "Place_Of_Srvc": 0,
+        "Tot_Benes": 0,
+        "Tot_Srvcs": 0,
+        "Tot_Bene_Day_Srvcs": 0,
+        "Avg_Sbmtd_Chrg": 0,
+        "Avg_Mdcr_Alowd_Amt": 0,
+        "Avg_Mdcr_Pymt_Amt": 0,
+        "Avg_Mdcr_Stdzd_Amt": 0
+    },
+    "null_percentages": {
+        "Rndrng_NPI": 0.0,
+        "Rndrng_Prvdr_Last_Org_Name": 0.0,
+        "Rndrng_Prvdr_First_Name": 5.56,
+        "Rndrng_Prvdr_MI": 35.08,
+        "Rndrng_Prvdr_Crdntls": 11.18,
+        "Rndrng_Prvdr_Ent_Cd": 0.0,
+        "Rndrng_Prvdr_St1": 0.0,
+        "Rndrng_Prvdr_St2": 76.12,
+        "Rndrng_Prvdr_City": 0.0,
+        "Rndrng_Prvdr_State_Abrvtn": 0.0,
+        "Rndrng_Prvdr_State_FIPS": 0.0,
+        "Rndrng_Prvdr_Zip5": 0.0,
+        "Rndrng_Prvdr_RUCA": 0.08,
+        "Rndrng_Prvdr_RUCA_Desc": 0.08,
+        "Rndrng_Prvdr_Cntry": 0.0,
+        "Rndrng_Prvdr_Type": 0.0,
+        "Rndrng_Prvdr_Mdcr_Prtcptg_Ind": 0.0,
+        "HCPCS_Cd": 0.0,
+        "HCPCS_Desc": 0.0,
+        "HCPCS_Drug_Ind": 0.0,
+        "Place_Of_Srvc": 0.0,
+        "Tot_Benes": 0.0,
+        "Tot_Srvcs": 0.0,
+        "Tot_Bene_Day_Srvcs": 0.0,
+        "Avg_Sbmtd_Chrg": 0.0,
+        "Avg_Mdcr_Alowd_Amt": 0.0,
+        "Avg_Mdcr_Pymt_Amt": 0.0,
+        "Avg_Mdcr_Stdzd_Amt": 0.0
+    },
+    "data_types": {
+        "Rndrng_NPI": "int64",
+        "Rndrng_Prvdr_Last_Org_Name": "object",
+        "Rndrng_Prvdr_First_Name": "object",
+        "Rndrng_Prvdr_MI": "object",
+        "Rndrng_Prvdr_Crdntls": "object",
+        "Rndrng_Prvdr_Ent_Cd": "object",
+        "Rndrng_Prvdr_St1": "object",
+        "Rndrng_Prvdr_St2": "object",
+        "Rndrng_Prvdr_City": "object",
+        "Rndrng_Prvdr_State_Abrvtn": "object",
+        "Rndrng_Prvdr_State_FIPS": "object",
+        "Rndrng_Prvdr_Zip5": "object",
+        "Rndrng_Prvdr_RUCA": "float64",
+        "Rndrng_Prvdr_RUCA_Desc": "object",
+        "Rndrng_Prvdr_Cntry": "object",
+        "Rndrng_Prvdr_Type": "object",
+        "Rndrng_Prvdr_Mdcr_Prtcptg_Ind": "object",
+        "HCPCS_Cd": "object",
+        "HCPCS_Desc": "object",
+        "HCPCS_Drug_Ind": "object",
+        "Place_Of_Srvc": "object",
+        "Tot_Benes": "int64",
+        "Tot_Srvcs": "float64",
+        "Tot_Bene_Day_Srvcs": "int64",
+        "Avg_Sbmtd_Chrg": "float64",
+        "Avg_Mdcr_Alowd_Amt": "float64",
+        "Avg_Mdcr_Pymt_Amt": "float64",
+        "Avg_Mdcr_Stdzd_Amt": "float64"
+    },
+    "sample_values": {
+        "Rndrng_NPI": [
+            1003000126,
+            1003000126,
+            1003000126
+        ],
+        "Rndrng_Prvdr_Last_Org_Name": [
+            "Enkeshafi",
+            "Enkeshafi",
+            "Enkeshafi"
+        ],
+        "Rndrng_Prvdr_First_Name": [
+            "Ardalan",
+            "Ardalan",
+            "Ardalan"
+        ],
+        "Rndrng_Prvdr_MI": [
+            "L",
+            "L",
+            "L"
+        ],
+        "Rndrng_Prvdr_Crdntls": [
+            "M.D.",
+            "M.D.",
+            "M.D."
+        ],
+        "Rndrng_Prvdr_Ent_Cd": [
+            "I",
+            "I",
+            "I"
+        ],
+        "Rndrng_Prvdr_St1": [
+            "6410 Rockledge Dr Ste 304",
+            "6410 Rockledge Dr Ste 304",
+            "6410 Rockledge Dr Ste 304"
+        ],
+        "Rndrng_Prvdr_St2": [
+            "Evanston Hospital",
+            "Evanston Hospital",
+            "Evanston Hospital"
+        ],
+        "Rndrng_Prvdr_City": [
+            "Bethesda",
+            "Bethesda",
+            "Bethesda"
+        ],
+        "Rndrng_Prvdr_State_Abrvtn": [
+            "MD",
+            "MD",
+            "MD"
+        ],
+        "Rndrng_Prvdr_State_FIPS": [
+            "24",
+            "24",
+            "24"
+        ],
+        "Rndrng_Prvdr_Zip5": [
+            20817,
+            20817,
+            20817
+        ],
+        "Rndrng_Prvdr_RUCA": [
+            1.0,
+            1.0,
+            1.0
+        ],
+        "Rndrng_Prvdr_RUCA_Desc": [
+            "Metropolitan area core: primary flow within an urbanized area of 50,000 and greater",
+            "Metropolitan area core: primary flow within an urbanized area of 50,000 and greater",
+            "Metropolitan area core: primary flow within an urbanized area of 50,000 and greater"
+        ],
+        "Rndrng_Prvdr_Cntry": [
+            "US",
+            "US",
+            "US"
+        ],
+        "Rndrng_Prvdr_Type": [
+            "Hospitalist",
+            "Hospitalist",
+            "Hospitalist"
+        ],
+        "Rndrng_Prvdr_Mdcr_Prtcptg_Ind": [
+            "Y",
+            "Y",
+            "Y"
+        ],
+        "HCPCS_Cd": [
+            "99221",
+            "99222",
+            "99231"
+        ],
+        "HCPCS_Desc": [
+            "Initial hospital care with straightforward or low level of medical decision making, per day, if using time, at least 40 minutes",
+            "Initial hospital care with straightforward or low-level medical decision making, if using time, at least 55 minutes",
+            "Subsequent hospital care with straightforward or low level of medical decision making, per day, if using time, at least 25 minutes"
+        ],
+        "HCPCS_Drug_Ind": [
+            "N",
+            "N",
+            "N"
+        ],
+        "Place_Of_Srvc": [
+            "F",
+            "F",
+            "F"
+        ],
+        "Tot_Benes": [
+            12,
+            22,
+            76
+        ],
+        "Tot_Srvcs": [
+            12.0,
+            22.0,
+            127.0
+        ],
+        "Tot_Bene_Day_Srvcs": [
+            12,
+            22,
+            127
+        ],
+        "Avg_Sbmtd_Chrg": [
+            250.22666667,
+            318.58181818,
+            95.732283465
+        ],
+        "Avg_Mdcr_Alowd_Amt": [
+            89.0625,
+            130.31272727,
+            54.82015748
+        ],
+        "Avg_Mdcr_Pymt_Amt": [
+            60.3125,
+            99.38,
+            43.557322835
+        ],
+        "Avg_Mdcr_Stdzd_Amt": [
+            54.669166667,
+            98.429545455,
+            38.748661417
+        ]
+    }
+}
