@@ -1,0 +1,12 @@
+# Large data files
+data/
+bronze/*.csv
+silver/*.csv
+gold/*.csv
+
+# Logs
+logs/
+
+# Python cache
+__pycache__/
+*.pyc
