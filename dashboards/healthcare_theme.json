@@ -1,0 +1,36 @@
+{
+  "name": "Healthcare Professional",
+  "dataColors": [
+    "#003087",
+    "#0066CC",
+    "#00A3E0",
+    "#00B388",
+    "#FF6B35",
+    "#FFB81C",
+    "#CC0000",
+    "#6B2D8B"
+  ],
+  "background": "#F8F9FA",
+  "foreground": "#003087",
+  "tableAccent": "#0066CC",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "fontFamily": [{"value": "Segoe UI"}],
+        "fontSize": [{"value": 11}],
+        "background": [{"color": {"solid": {"color": "#FFFFFF"}}}]
+      }
+    },
+    "card": {
+      "*": {
+        "background": [{"color": {"solid": {"color": "#003087"}}}],
+        "foreground": [{"color": {"solid": {"color": "#FFFFFF"}}}]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{"color": {"solid": {"color": "#F0F4F8"}}}]
+      }
+    }
+  }
+}
